@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>VESTORA VIP | Learn. Grow. Advance.</title>
+<style>
+:root{--gold:#e2b85d;--gold-light:#ffe3a0;--bg:#080808;--panel:#151515;--muted:#b8b3a8;--line:#3b3020}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f8f5ed;font-family:Arial,Helvetica,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#090909f5;border-bottom:1px solid var(--line);padding:13px max(5%,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:900;letter-spacing:2px;color:var(--gold-light);font-size:21px}.logo small{display:block;font-size:9px;color:#b8b3a8;letter-spacing:3px;margin-top:4px}
+nav{display:flex;align-items:center;gap:20px}nav a{color:#eee;text-decoration:none;font-size:13px}nav a:hover{color:var(--gold-light)}
+button,.btn{border:0;border-radius:9px;padding:12px 17px;background:linear-gradient(120deg,var(--gold),var(--gold-light));color:#17120a;font-weight:800;cursor:pointer}button:hover,.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+main{max-width:1120px;margin:auto;padding:30px 5% 70px}.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center;padding:68px 0 48px}
+.kicker{color:var(--gold);font-size:11px;letter-spacing:3px;font-weight:bold}.hero h1{font-size:clamp(40px,6vw,68px);line-height:1.02;margin:15px 0}.hero h1 span{color:var(--gold-light)}p{color:var(--muted);line-height:1.65}
+.hero-card,.panel,.tier,.lesson{background:linear-gradient(145deg,#1b1a17,#101010);border:1px solid var(--line);border-radius:17px;padding:22px}.hero-card{text-align:center;box-shadow:0 18px 55px #000}.seal{height:112px;width:112px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:5px auto 18px;color:var(--gold-light);font-size:46px;font-weight:900;box-shadow:0 0 32px #e2b85d24}
+.notice{border:1px solid #665127;background:#211b0e;color:#efdfb9;border-radius:12px;padding:14px 16px;font-size:13px;line-height:1.6}
+section{margin-top:44px}h2{font-size:28px;margin:0 0 7px}.subtitle{margin-top:0}.stats,.cards,.lessons{display:grid;gap:14px}.stats{grid-template-columns:repeat(3,1fr)}.cards{grid-template-columns:repeat(3,1fr)}.lessons{grid-template-columns:repeat(3,1fr)}
+.stat strong{display:block;color:var(--gold-light);font-size:25px;margin-top:8px}.stat span{font-size:12px;color:#aaa}
+.tier h3{color:var(--gold-light);margin:0 0 8px}.tier .price{font-weight:900;font-size:22px;margin:13px 0}.tier ul{padding-left:19px;color:#c5c0b6;line-height:1.9;font-size:13px}.pill{display:inline-block;border-radius:20px;background:var(--gold-light);color:#211807;padding:5px 9px;font-size:10px;font-weight:900}
+.lesson video{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:11px;background:#090909;display:block;margin-bottom:13px}.lesson .video-meta{font-size:11px;color:#9e988d;margin:4px 0}.lesson h3{font-size:16px;margin:5px 0}.lesson button{width:100%;margin-top:8px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.step{padding:17px;border:1px solid var(--line);border-radius:13px;background:#111}.step b{color:var(--gold-light)}
+footer{border-top:1px solid var(--line);padding:25px 5%;text-align:center;color:#8c877d;font-size:12px}
+.modal{display:none;position:fixed;inset:0;background:#000c;z-index:10;align-items:center;justify-content:center;padding:18px}.modal.open{display:flex}.modalbox{max-width:420px;width:100%;background:#171512;border:1px solid var(--gold);border-radius:16px;padding:24px}.modalbox input{width:100%;padding:12px;margin:8px 0 15px;border:1px solid #51452d;border-radius:8px;background:#090909;color:white}.close{float:right;background:#302a20;color:white}
+@media(max-width:760px){header{padding:12px 5%}nav{gap:9px}nav a{display:none}.hero{grid-template-columns:1fr;padding-top:40px}.cards,.lessons,.steps{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.logo{font-size:18px}}
+</style>
+</head>
+<body>
+<header><div class="logo">VESTORA VIP<small>LEARN • GROW • ADVANCE</small></div><nav><a href="#how">How it works</a><a href="#membership">Membership</a><a href="#library">Video library</a><button onclick="openLogin()">Member sign in</button></nav></header>
+<main>
+<div class="hero">
+ <div><div class="kicker">WELCOME TO VESTORA VIP</div><h1>Make every lesson<br><span>count.</span></h1><p>Discover useful video lessons, build practical knowledge and follow your learning progress — all in one easy-to-use member area.</p><button onclick="document.querySelector('#membership').scrollIntoView()">Explore membership</button></div>
+ <div class="hero-card"><div class="seal">V</div><div class="kicker">YOUR LEARNING JOURNEY</div><h2>Start with what matters.</h2><p>Choose the content access that fits your interests. Learn at your own pace and keep track of completed lessons.</p></div>
+</div>
+<div class="notice"><strong>Clear and honest membership information:</strong> VESTORA VIP is a learning-content platform. Any future membership fee must be for clearly described learning content only. Watching videos does not generate cash, guarantee income or create a right to withdraw money. Online payments, deposits and withdrawals are not enabled on this website.</div>
+<section id="how"><h2>How it works</h2><p class="subtitle">Three simple steps to get started.</p><div class="steps"><div class="step"><b>01 — Create your profile</b><p>Choose a display name and explore the member area.</p></div><div class="step"><b>02 — Choose your access</b><p>Compare the content included in each membership level before making a decision.</p></div><div class="step"><b>03 — Learn and track progress</b><p>Watch lessons, mark them complete and view your learning activity.</p></div></div></section>
+<section id="dashboard"><h2>Your dashboard</h2><p class="subtitle">A simple overview of your learning activity.</p><div class="stats"><div class="panel stat"><span>Selected membership</span><strong id="memberLevel">Guest</strong></div><div class="panel stat"><span>Payment status</span><strong id="payStatus">Not submitted</strong></div><div class="panel stat"><span>Learning points</span><strong id="points">0</strong></div><div class="panel stat"><span>Lessons completed</span><strong id="completed">0</strong></div></div></section>
+<section id="membership"><h2>Membership levels</h2><p class="subtitle">Membership plans and pricing shown below are for VESTORA VIP learning content.</p><div class="cards" id="tiers"></div></section>
+<section id="library"><h2>Video learning library</h2><p class="subtitle">Select a membership level to watch its included short video lessons.</p><div class="lessons" id="videoList"></div></section>
+<section id="payment"><h2>EcoCash payment</h2><p class="subtitle">Pay the selected membership amount to the EcoCash number below, then submit your transaction details for review.</p><div class="panel">
+<p><strong style="color:var(--gold-light);font-size:22px">EcoCash: 0783626166</strong></p>
+<p id="payAmount">Select a VIP level above to see the amount to pay.</p>
+<form id="paymentForm" onsubmit="submitPayment(event)">
+<label>Full name</label><input id="payName" required placeholder="Your name" style="width:100%;padding:12px;margin:8px 0;border:1px solid #51452d;border-radius:8px;background:#090909;color:white">
+<label>EcoCash transaction/reference number</label><input id="txn" required placeholder="Transaction number" style="width:100%;padding:12px;margin:8px 0;border:1px solid #51452d;border-radius:8px;background:#090909;color:white">
+<button type="submit">Submit payment for review</button>
+</form>
+<p id="paymentStatus" class="notice" style="display:none;margin-top:15px"></p>
+</div></section>
+<section id="contact"><h2>Questions? Contact the administrator</h2><div class="panel"><p>Ask for the membership fee, exactly what content is included, cancellation terms and refund policy before paying. Never send money until you have independently verified the service and payment recipient.</p><p><strong style="color:var(--gold-light)">EcoCash contact:</strong> 0783626166</p><p><strong style="color:var(--gold-light)">InnBucks:</strong> Contact the administrator to ask questions; no InnBucks payment connection is active.</p><p><strong style="color:var(--gold-light)">Payment status:</strong> This demo cannot receive deposits, confirm payments or process withdrawals. Do not send money based on this preview.</p><button onclick="alert('This demo is for membership enquiries only. It does not accept deposits, confirm payments or process withdrawals.')">Ask about membership</button></div></section>
+</main>
+<footer>© 2026 VESTORA VIP. All rights reserved. | Demo website — sample content and features.</footer>
+<div class="modal" id="loginModal"><div class="modalbox"><button class="close" onclick="closeLogin()">Close</button><h2>Welcome back</h2><p>Enter a display name to explore the demo. This preview does not create or save an account.</p><label for="displayName">Your display name</label><input id="displayName" placeholder="e.g. Alex"><button onclick="demoLogin()">Continue</button></div></div>
+<script>
+const plans=[
+
+{name:"VIP 1",price:"$5",perVideo:"$0.70",description:"Starter learning access",lessons:["Welcome and orientation","How to learn online","Digital learning basics","Learning safely online"]},
+{name:"VIP 2",price:"$10",perVideo:"$0.82",description:"More guided learning topics",lessons:["Digital skills for beginners","Building productive habits","Staying safe online","Communication basics","Time management","Problem solving"]},
+{name:"VIP 3",price:"$20",perVideo:"$0.90",description:"A wider range of practical lessons",lessons:["Communication skills","Personal budgeting basics","Creative problem solving","Goal setting","Study skills","Digital safety","Entrepreneurship basics","Customer care","Leadership basics","Career planning"]},
+{name:"VIP 4",price:"$30",perVideo:"$1.23",description:"Advanced personal development topics",lessons:["Planning a small project","Entrepreneurship basics","Customer care essentials","Business planning","Marketing basics","Financial basics","Teamwork","Leadership","Communication","Project management","Sales basics","Brand building","Customer service","Career development","Digital productivity"]},
+{name:"VIP 5",price:"$50",perVideo:"$1.23",description:"Complete learning library access",lessons:["Business fundamentals","Leadership essentials","Career development","Advanced communication","Advanced budgeting","Business strategy","Marketing strategy","Customer retention","Leadership practice","Project planning","Problem solving","Personal branding","Digital business","Professional skills","Entrepreneurship","Sales strategy","Team management","Growth planning","Career advancement","Final learning review"]}
+];
+let selected="VIP 1",points=0,completed=0;
+function drawPlans(){document.getElementById("tiers").innerHTML=plans.map((p,i)=>`<article class="tier">${i===4?'<span class="pill">ALL SAMPLE LESSONS</span>':''}<h3>${p.name}</h3><div class="price">${p.price}</div><p>${p.description}</p><ul><li>${p.lessons.length} video lessons</li><li>${p.perVideo} per video</li><li>Learning progress tracking</li><li>Learning points in demo mode</li></ul><button onclick="choosePlan('${p.name}')">${selected===p.name?"Selected":"View this level"}</button></article>`).join("")}
+function drawLessons(){const p=plans.find(x=>x.name===selected);document.getElementById("videoList").innerHTML=p.lessons.map((name,i)=>{const videoNo=((i + plans.findIndex(x=>x.name===selected)*4)%20)+1; const file=String(videoNo).padStart(2,"0"); return `<article class="lesson"><video controls preload="metadata" playsinline src="videos/vip-video-${file}.mp4"></video><h3>${name}</h3><p class="video-meta">${selected} · Lesson ${i+1} · 3-second lesson · voice tip included</p><button onclick="completeLesson('${name.replace(/'/g,"\'")}')">Mark as completed</button></article>`}).join("")}
+function choosePlan(name){
+selected=name;
+const p=plans.find(x=>x.name===name);
+document.getElementById("memberLevel").textContent=name;
+document.getElementById("payAmount").textContent="Amount to pay: "+p.price+" to EcoCash 0783626166";
+drawPlans();drawLessons();
+document.getElementById("payment").scrollIntoView()
+}
+function submitPayment(e){
+e.preventDefault();
+const p=plans.find(x=>x.name===selected);
+if(selected==="VIP 1" && p.price==="$5" || selected){
+  document.getElementById("payStatus").textContent="Payment pending review";
+  document.getElementById("paymentStatus").style.display="block";
+  document.getElementById("paymentStatus").innerHTML="<strong>Payment submitted.</strong> Your "+selected+" payment is pending administrator review. Access will be activated after the payment received on EcoCash 0783626166 has been verified.";
+  localStorage.setItem("vestoraPayment",JSON.stringify({name:document.getElementById("payName").value,level:selected,amount:p.price,transaction:document.getElementById("txn").value,status:"Pending review"}));
+  document.getElementById("paymentForm").reset();
+}
+}
+function completeLesson(name){completed++;points+=10;document.getElementById("completed").textContent=completed;document.getElementById("points").textContent=points;alert("Lesson marked complete in this demo. You earned 10 learning points (not cash).")}
+function openLogin(){document.getElementById("loginModal").classList.add("open")}function closeLogin(){document.getElementById("loginModal").classList.remove("open")}
+function demoLogin(){const name=document.getElementById("displayName").value.trim();if(!name){alert("Please enter your display name.");return}closeLogin();alert("Welcome, "+name+"! You are now viewing the VESTORA VIP demo. No account details have been stored.")}
+drawPlans();drawLessons();
+</script>
+</body></html>
